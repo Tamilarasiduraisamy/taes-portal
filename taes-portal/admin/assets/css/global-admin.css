@@ -1,0 +1,357 @@
+/* TAES Portal Global Admin Styles
+ * This file contains global styles for all admin pages of the TAES Portal plugin
+ * Includes standardized styling for tables, forms, buttons, and other UI components
+ */
+
+/* Global Styles */
+.taes-admin-page {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    color: #444;
+    line-height: 1.5;
+    max-width: 100%;
+}
+
+/* Admin Container */
+.taes-admin-container {
+    padding: 20px;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.taes-admin-header {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.taes-admin-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+}
+
+.taes-admin-header p {
+    margin: 0;
+    color: #666;
+}
+
+/* Tables Styling */
+.taes-admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border: 1px solid #e5e5e5;
+}
+
+.taes-admin-table th {
+    background-color: #f9f9f9;
+    text-align: left;
+    padding: 12px 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e5e5;
+    position: relative;
+    cursor: pointer;
+}
+
+.taes-admin-table th.sorting:after {
+    content: "↕";
+    font-size: 12px;
+    color: #999;
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.taes-admin-table th.sorting_asc:after {
+    content: "↑";
+    color: #007cba;
+}
+
+.taes-admin-table th.sorting_desc:after {
+    content: "↓";
+    color: #007cba;
+}
+
+.taes-admin-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e5e5e5;
+    vertical-align: middle;
+}
+
+.taes-admin-table tr:last-child td {
+    border-bottom: none;
+}
+
+.taes-admin-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* DataTables Specific Styling */
+table.dataTable {
+    width: 100% !important;
+    margin-bottom: 20px !important;
+    border: 1px solid #e5e5e5 !important;
+    border-collapse: collapse !important;
+}
+
+table.dataTable thead th {
+    background-color: #f9f9f9 !important;
+    text-align: left !important;
+    padding: 12px 15px !important;
+    font-weight: 600 !important;
+    border-bottom: 1px solid #e5e5e5 !important;
+    position: relative !important;
+    cursor: pointer !important;
+}
+
+table.dataTable thead .sorting:after,
+table.dataTable thead .sorting_asc:after,
+table.dataTable thead .sorting_desc:after {
+    position: absolute !important;
+    right: 8px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    font-size: 12px !important;
+}
+
+table.dataTable thead .sorting:after {
+    content: "↕" !important;
+    color: #999 !important;
+}
+
+table.dataTable thead .sorting_asc:after {
+    content: "↑" !important;
+    color: #007cba !important;
+}
+
+table.dataTable thead .sorting_desc:after {
+    content: "↓" !important;
+    color: #007cba !important;
+}
+
+table.dataTable tbody td {
+    padding: 12px 15px !important;
+    border-bottom: 1px solid #e5e5e5 !important;
+    vertical-align: middle !important;
+}
+
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_processing,
+.dataTables_wrapper .dataTables_paginate {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 5px 10px;
+    margin-left: 2px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #f9f9f9;
+    border-color: #ccc;
+}
+
+/* Forms Styling */
+.taes-admin-form {
+    max-width: 100%;
+}
+
+.taes-form-row {
+    margin-bottom: 20px;
+}
+
+.taes-form-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.taes-form-input,
+.taes-form-textarea,
+.taes-form-select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.taes-form-input:focus,
+.taes-form-textarea:focus,
+.taes-form-select:focus {
+    border-color: #007cba;
+    box-shadow: 0 0 0 1px #007cba;
+    outline: none;
+}
+
+.taes-form-textarea {
+    min-height: 150px;
+}
+
+/* Button Styling */
+.taes-button {
+    display: inline-block;
+    padding: 8px 15px;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.taes-button-primary {
+    background-color: #007cba;
+    color: #fff;
+    border-color: #007cba;
+}
+
+.taes-button-primary:hover {
+    background-color: #0071a1;
+    border-color: #0071a1;
+}
+
+.taes-button-secondary {
+    background-color: #f7f7f7;
+    color: #555;
+    border-color: #ccc;
+}
+
+.taes-button-secondary:hover {
+    background-color: #f0f0f0;
+    border-color: #999;
+}
+
+.taes-button-danger {
+    background-color: #dc3545;
+    color: #fff;
+    border-color: #dc3545;
+}
+
+.taes-button-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+/* Card Styling */
+.taes-card {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.taes-card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    background-color: #f9f9f9;
+}
+
+.taes-card-body {
+    padding: 20px;
+}
+
+.taes-card-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    background-color: #f9f9f9;
+}
+
+/* Notification styling */
+.taes-notice {
+    padding: 12px 15px;
+    margin: 15px 0;
+    border-radius: 4px;
+    border-left: 4px solid;
+}
+
+.taes-notice-info {
+    background-color: #e5f5fa;
+    border-left-color: #007cba;
+}
+
+.taes-notice-success {
+    background-color: #ecf7ed;
+    border-left-color: #46b450;
+}
+
+.taes-notice-warning {
+    background-color: #fff8e5;
+    border-left-color: #ffb900;
+}
+
+.taes-notice-error {
+    background-color: #fbeaea;
+    border-left-color: #dc3232;
+}
+
+/* Select2 Overrides */
+.select2-container--default .select2-selection--single {
+    height: 36px !important;
+    border: 1px solid #ddd !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 36px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 34px !important;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 782px) {
+    .taes-admin-table thead {
+        display: none;
+    }
+
+    .taes-admin-table,
+    .taes-admin-table tbody,
+    .taes-admin-table tr,
+    .taes-admin-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .taes-admin-table tr {
+        margin-bottom: 15px;
+        border: 1px solid #e5e5e5;
+    }
+
+    .taes-admin-table td {
+        position: relative;
+        padding-left: 40%;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+
+    .taes-admin-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        width: 35%;
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: 600;
+    }
+
+    .taes-admin-table td:last-child {
+        border-bottom: none;
+    }
+
+    .taes-form-row {
+        margin-bottom: 15px;
+    }
+}

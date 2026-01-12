@@ -1,0 +1,266 @@
+/* Hide WordPress admin elements for custom post types */
+body.post-type-oemmanual #wpbody-content > .wrap > h1,
+body.post-type-file-share #wpbody-content > .wrap > h1,
+body.post-type-outage-report #wpbody-content > .wrap > h1,
+body.post-type-technical-bulletin #wpbody-content > .wrap > h1,
+body.post-type-unit-parts-list #wpbody-content > .wrap > h1,
+body.post-type-taes_units #wpbody-content > .wrap > h1,
+body.post-type-taes_tugp #wpbody-content > .wrap > h1,
+body.post-type-taes_support #wpbody-content > .wrap > h1 { 
+    display: none;
+}
+
+/* Hide Add New button */
+body.post-type-oemmanual .page-title-action,
+body.post-type-file-share .page-title-action,
+body.post-type-outage-report .page-title-action,
+body.post-type-technical-bulletin .page-title-action,
+body.post-type-unit-parts-list .page-title-action,
+body.post-type-taes_units .page-title-action,
+body.post-type-taes_tugp .page-title-action,
+body.post-type-taes_support .page-title-action { 
+    display: none !important;
+}
+
+/* Hide permalink */
+body.post-type-oemmanual #edit-slug-box,
+body.post-type-file-share #edit-slug-box,
+body.post-type-outage-report #edit-slug-box,
+body.post-type-technical-bulletin #edit-slug-box,
+body.post-type-unit-parts-list #edit-slug-box,
+body.post-type-taes_units #edit-slug-box,
+body.post-type-taes_tugp #edit-slug-box,
+body.post-type-taes_support #edit-slug-box { 
+    display: none !important;
+}
+
+/* Hide screen meta */
+body.post-type-oemmanual #screen-meta,
+body.post-type-file-share #screen-meta,
+body.post-type-outage-report #screen-meta,
+body.post-type-technical-bulletin #screen-meta,
+body.post-type-unit-parts-list #screen-meta,
+body.post-type-taes_units #screen-meta,
+body.post-type-taes_tugp #screen-meta,
+body.post-type-taes_support #screen-meta { 
+    display: none;
+}
+
+/* Hide screen meta links */
+body.post-type-oemmanual #screen-meta-links,
+body.post-type-file-share #screen-meta-links,
+body.post-type-outage-report #screen-meta-links,
+body.post-type-technical-bulletin #screen-meta-links,
+body.post-type-unit-parts-list #screen-meta-links,
+body.post-type-taes_units #screen-meta-links,
+body.post-type-taes_tugp #screen-meta-links,
+body.post-type-taes_support #screen-meta-links { 
+    display: none;
+}
+
+/* Remove padding */
+body.post-type-oemmanual #wpcontent #wpbody #wpbody-content,
+body.post-type-file-share #wpcontent #wpbody #wpbody-content,
+body.post-type-outage-report #wpcontent #wpbody #wpbody-content,
+body.post-type-technical-bulletin #wpcontent #wpbody #wpbody-content,
+body.post-type-unit-parts-list #wpcontent #wpbody #wpbody-content,
+body.post-type-taes_units #wpcontent #wpbody #wpbody-content,
+body.post-type-taes_tugp #wpcontent #wpbody #wpbody-content,
+body.post-type-taes_support #wpcontent #wpbody #wpbody-content { 
+    padding: 0;
+}
+
+/* Hide admin menu */
+body.post-type-oemmanual #adminmenumain,
+body.post-type-file-share #adminmenumain,
+body.post-type-outage-report #adminmenumain,
+body.post-type-technical-bulletin #adminmenumain,
+body.post-type-unit-parts-list #adminmenumain,
+body.post-type-taes_units #adminmenumain,
+body.post-type-taes_tugp #adminmenumain,
+body.post-type-taes_support #adminmenumain { 
+    display: none;
+}
+
+/* Remove left margin */
+body.post-type-oemmanual #wpcontent,
+body.post-type-file-share #wpcontent,
+body.post-type-outage-report #wpcontent,
+body.post-type-technical-bulletin #wpcontent,
+body.post-type-unit-parts-list #wpcontent,
+body.post-type-taes_units #wpcontent,
+body.post-type-taes_tugp #wpcontent,
+body.post-type-taes_support #wpcontent { 
+    margin-left: 0;
+}
+
+/* Hide footer */
+body.post-type-oemmanual #wpfooter,
+body.post-type-file-share #wpfooter,
+body.post-type-outage-report #wpfooter,
+body.post-type-technical-bulletin #wpfooter,
+body.post-type-unit-parts-list #wpfooter,
+body.post-type-taes_units #wpfooter,
+body.post-type-taes_tugp #wpfooter,
+body.post-type-taes_support #wpfooter { 
+    display: none;
+}
+
+/* Hide notices */
+body.post-type-oemmanual .notice,
+body.post-type-file-share .notice,
+body.post-type-outage-report .notice,
+body.post-type-technical-bulletin .notice,
+body.post-type-unit-parts-list .notice,
+body.post-type-taes_units .notice,
+body.post-type-taes_tugp .notice,
+body.post-type-taes_support .notice { 
+    display: none !important;
+}
+
+/* Hide update nag */
+body.post-type-oemmanual .update-nag,
+body.post-type-file-share .update-nag,
+body.post-type-outage-report .update-nag,
+body.post-type-technical-bulletin .update-nag,
+body.post-type-unit-parts-list .update-nag,
+body.post-type-taes_units .update-nag,
+body.post-type-taes_tugp .update-nag,
+body.post-type-taes_support .update-nag { 
+    display: none;
+}
+
+/* Hide admin bar */
+body.post-type-oemmanual #wpadminbar,
+body.post-type-file-share #wpadminbar,
+body.post-type-outage-report #wpadminbar,
+body.post-type-technical-bulletin #wpadminbar,
+body.post-type-unit-parts-list #wpadminbar,
+body.post-type-taes_units #wpadminbar,
+body.post-type-taes_tugp #wpadminbar,
+body.post-type-taes_support #wpadminbar { 
+    display: none;
+}
+
+/* Adjust body margin */
+body.post-type-oemmanual,
+body.post-type-file-share,
+body.post-type-outage-report,
+body.post-type-technical-bulletin,
+body.post-type-unit-parts-list,
+body.post-type-taes_units,
+body.post-type-taes_tugp,
+body.post-type-taes_support { 
+    margin-top: 0 !important;
+}
+
+/* Full height iframe */
+body.post-type-oemmanual #wpwrap,
+body.post-type-file-share #wpwrap,
+body.post-type-outage-report #wpwrap,
+body.post-type-technical-bulletin #wpwrap,
+body.post-type-unit-parts-list #wpwrap,
+body.post-type-taes_units #wpwrap,
+body.post-type-taes_tugp #wpwrap,
+body.post-type-taes_support #wpwrap { 
+    height: 100vh;
+}
+
+/* Adjust main content width for sidebar */
+body.post-type-oemmanual #post-body.columns-2 #postbox-container-2,
+body.post-type-file-share #post-body.columns-2 #postbox-container-2,
+body.post-type-outage-report #post-body.columns-2 #postbox-container-2,
+body.post-type-technical-bulletin #post-body.columns-2 #postbox-container-2,
+body.post-type-unit-parts-list #post-body.columns-2 #postbox-container-2,
+body.post-type-taes_units #post-body.columns-2 #postbox-container-2,
+body.post-type-taes_tugp #post-body.columns-2 #postbox-container-2,
+body.post-type-taes_support #post-body.columns-2 #postbox-container-2 { 
+    width: calc(100% - 300px);
+    margin-right: 300px;
+}
+body.post-type-taes_units.acf-admin-5-3 #post-body.columns-2 #postbox-container-2{
+	width:100%;
+	margin-right:auto;
+}
+.acf-icon.-cancel:before {
+    margin: 3px 0 0 -1px!important;
+}
+.acf-icon.-pencil:before {
+    margin-top: 4px!important;
+}
+.plugins a.delete, .row-actions span.delete a{
+	color: #d63638;
+}
+
+.units-info.ticket_details {
+    display: flex;
+    margin-bottom: 20px;
+	width:100%;
+}
+.ticket_details .unit-company {
+    width: 100%;
+    background: #f9f9f9;
+    padding: 0 10px;
+}
+.ticket_details .unit-company .info-details {
+	display: flex;
+	gap: 4px;
+	margin-bottom: 12px;
+}
+.units-info.ticket_details .info-details-head {
+    color: #000;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    overflow-wrap: break-word;
+}
+.units-info.ticket_details .info-details-value{
+    color: #7C7C7C;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    overflow-wrap: break-word;
+}
+.unit-name-wrap {
+    text-align: center;
+    font-family: "Toshiba Sans", Sans-serif;
+    padding: 22px 15px;
+    border-bottom: 1px solid #D9D9D9;
+    margin-bottom: 22px;
+}
+.unit-name {
+    color: #0064D2;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+	text-transform:capitalize;
+}
+.units-info.info-details-value {
+    color: #7C7C7C;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    overflow-wrap: break-word;
+}
+/* div#taes_ttdiv {
+    display: none;
+} */
+.info-details-value {
+    text-transform: capitalize;
+}
+button.handle-order-higher {
+    display: none;
+}
+button.handle-order-lower {
+    display: none;
+}
+.no-customize-support.sticky-menu #adminmenuwrap {
+    position: relative;
+}

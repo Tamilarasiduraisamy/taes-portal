@@ -1,0 +1,341 @@
+.popup-content h3 {
+    color: #101010;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 46px;
+    margin-bottom: 56px;
+}
+
+.popup-content .comm-step-text {
+    color: #101010;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 23px;
+}
+
+.popup-content .comm-step-text b {
+    font-weight: 500;
+}
+
+.popup-content .unitnamelist {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+}
+
+.popup-content .unitname {
+    color: #101010;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 46px;
+    padding: 13px 12px 12px 13px;
+    border-radius: 10px;
+    background: rgba(0, 100, 210, 0.05);
+    min-width: 135px;
+    text-align: center;
+}
+
+.popup-content .unitname:hover,
+.popup-content .unitname.selected,
+.popup-content .unitname:checked {
+    background: #E61E1E;
+    color: #fff;
+    cursor: pointer;
+}
+
+.popup-content .selectall-btn {
+    color: #E61E1E;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    background: transparent;
+    padding: 13px 12px 12px;
+    box-shadow: none;
+}
+
+.popup-content .step1 {
+    margin-bottom: 45px;
+}
+
+.popup-content .fileupload {
+    text-align: center;
+    padding: 20px 20px 32px;
+    background: #F5F5F5;
+}
+
+.popup-content .file-btn {
+    color: #E61E1E;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 28px;
+    border: 1px solid #E61E1E;
+    border-radius: 0;
+    background: transparent;
+    padding: 6px 40px 7px;
+    margin-top: 8px;
+}
+
+.popup-content .step2 p {
+    color: #000;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+}
+
+.popup-content .upload-icon {
+    position: relative;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.upload-progress {
+    margin: 20px auto;
+    padding: 0;
+    width: 90%;
+    height: 30px;
+    overflow: hidden;
+    background: #e5e5e5;
+    border-radius: 6px;
+}
+
+.bar {
+    position: relative;
+    float: left;
+    min-width: 1%;
+    height: 100%;
+    background: cornflowerblue;
+}
+
+.percent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    font-family: tahoma, arial, helvetica;
+    font-size: 12px;
+    color: white;
+}
+
+.fileuploader {
+    position: relative;
+    width: 60%;
+    margin: auto;
+    height: 400px;
+    border: 4px dashed #ddd;
+    background: #f6f6f6;
+    margin-top: 85px;
+}
+
+.fileuploader #upload-label {
+    background: rgba(231, 97, 92, 0);
+    color: #fff;
+    position: absolute;
+    height: 115px;
+    top: 20%;
+    left: 0;
+    right: 0;
+    margin-right: auto;
+    margin-left: auto;
+    min-width: 20%;
+    text-align: center;
+    cursor: pointer;
+}
+
+.fileuploader.active {
+    background: #fff;
+}
+
+.fileuploader.active #upload-label {
+    background: #fff;
+    color: #e7615c;
+}
+
+.fileuploader #upload-label i:hover {
+    color: #444;
+    font-size: 9.4rem;
+    -webkit-transition: width 2s;
+}
+
+.fileuploader #upload-label span.title {
+    font-size: 1em;
+    font-weight: bold;
+    display: block;
+}
+
+span.tittle {
+    position: relative;
+    top: 222px;
+    color: #bdbdbd;
+}
+
+.fileuploader #upload-label i {
+    text-align: center;
+    display: block;
+    color: #e7615c;
+    height: 115px;
+    font-size: 9.5rem;
+    position: absolute;
+    top: -12px;
+    left: 0;
+    right: 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.step3 {
+    text-align: center;
+    margin-top: 57px;
+}
+
+.sharebtn {
+    color: #FFF;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 28px;
+    background: #E61E1E;
+    padding: 6px 45px 7px 46px;
+}
+
+/** Preview of collections of uploaded documents **/
+.preview-container {
+    position: relative;
+    bottom: 0px;
+    width: 35%;
+    margin: auto;
+    top: 25px;
+    visibility: hidden;
+}
+
+.preview-container #previews {
+    max-height: 400px;
+    overflow: auto;
+}
+
+.preview-container #previews .zdrop-info {
+    width: 88%;
+    margin-right: 2%;
+}
+
+.preview-container #previews.collection {
+    margin: 0;
+    box-shadow: none;
+}
+
+.preview-container #previews.collection .collection-item {
+    background-color: #e0e0e0;
+}
+
+.preview-container #previews.collection .actions a {
+    width: 1.5em;
+    height: 1.5em;
+    line-height: 1;
+}
+
+.preview-container #previews.collection .actions a i {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+.preview-container #previews.collection .dz-error-message {
+    font-size: 0.8em;
+    margin-top: -12px;
+    color: #F44336;
+}
+
+
+
+/*media queries*/
+
+@media only screen and (max-width: 601px) {
+    .fileuploader {
+        width: 100%;
+    }
+
+    .preview-container {
+        width: 100%;
+    }
+}
+
+.popup-content .dz-file-preview {
+    display: flex;
+    justify-content: space-between;
+    padding: 17px 22px 17px 0px;
+    border-bottom: 1px solid rgba(157, 157, 157, 0.15);
+    position: relative;
+}
+
+.popup-content .dz-image,
+.popup-content .dz-error-message,
+.popup-content .dz-success-mark,
+.popup-content .dz-error-mark {
+    display: none;
+}
+
+.popup-content .dz-progress {}
+
+.popup-content .dz-details {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.popup-content .dz-filename {
+    color: #000;
+    text-align: center;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 484px;
+    text-align: left;
+}
+
+.popup-content .dz-size,
+.popup-content .dz-size strong {
+    color: #6D6D6D;
+    text-align: center;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.popup-content .dz-remove {
+    font-size: 0;
+    position: relative;
+}
+
+.popup-content .dz-remove:before {
+    content: 'x';
+    color: #000;
+    text-align: center;
+    font-family: "Toshiba Sans", Sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.popup-content .dz-preview.dz-error {
+    display: none;
+}
